@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PeopleFree — 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; color: #1c1c1e; }
+  h1 { font-size: 1.7em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.2em; margin-top: 1.8em; }
+  .meta { color: #6b6b70; font-size: 0.9em; margin-bottom: 2em; }
+  .callout { background: #f0f4ff; border-left: 4px solid #4a6cf7; padding: 12px 16px; border-radius: 8px; margin: 1.2em 0; }
+  code { background: #eee; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  a { color: #1c5bf0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f2f2f7; }
+    .callout { background: #161a2e; border-left-color: #6b8bff; }
+    code { background: #1c1c1e; }
+    a { color: #6b9bff; }
+  }
+</style>
+</head>
+<body>
+  <h1>PeopleFree（非人像管家）— 隐私政策</h1>
+  <p class="meta">生效日期：2026 年 6 月 28 日 &middot; <a href="privacy-policy.html">English</a></p>
+
+  <div class="callout">
+    <strong>一句话总结：</strong>PeopleFree 不收集、不传输、也不分享你的任何个人数据。你的照片绝不离开设备，人脸识别与重复照片识别全部在本机运行。没有广告、没有追踪、没有第三方统计。
+  </div>
+
+  <h2>1. 我们是谁</h2>
+  <p>PeopleFree（中文名「非人像管家」，以下简称“本应用”）由 Kai Feng 开发。本政策说明你在 iPhone 上使用本应用时，应用如何处理数据。</p>
+
+  <h2>2. 我们收集的信息</h2>
+  <p>我们不收集任何个人信息。本应用没有服务器，也没有账号系统——不需要注册，也不会向我们或任何第三方发送任何内容。</p>
+
+  <h2>3. 你的照片与本机处理</h2>
+  <p>PeopleFree 通过 Apple 的 PhotoKit 框架访问你的图库，仅用于以下两个目的：</p>
+  <ul>
+    <li><strong>读取</strong>照片，进行<em>本机</em>分析——用 Apple Vision 框架做人脸识别，找出其中<em>没有人物</em>的照片；并用感知图像哈希找出相似重复照片与连拍。</li>
+    <li><strong>移动</strong>你选中的照片到系统的“最近删除”相簿，照片在那里 30 天内可恢复。</li>
+  </ul>
+  <p>你的照片<strong>绝不会被上传</strong>，绝不会被发送到网络，也绝不会分享给任何人。人脸识别与感知哈希完全在本机运行。你可以随时在<em>iOS 设置 → PeopleFree</em>中撤销照片访问权限。</p>
+
+  <h2>4. 存储在本设备上的数据</h2>
+  <p>本应用在其私有的 Application Support 容器中保存少量小文件，且它们绝不离开你的设备：</p>
+  <ul>
+    <li>扫描结果缓存（人脸识别结论与感知哈希），避免重复分析未变化的照片。</li>
+    <li>你标记为“保留”（受删除保护）的照片列表，以本地照片标识符记录。</li>
+  </ul>
+  <p>这些文件不含超出应用运行所需的任何个人数据，卸载应用即被删除。</p>
+
+  <h2>5. 本应用申请的权限</h2>
+  <ul>
+    <li><code>NSPhotoLibraryUsageDescription</code>——读取图库以找出无人像照片与重复照片。</li>
+    <li><code>NSPhotoLibraryAddUsageDescription</code>——把你选择的照片移至最近删除。</li>
+  </ul>
+  <p>本应用不申请任何其他权限。</p>
+
+  <h2>6. 不追踪、不广告、不统计</h2>
+  <p>PeopleFree 不含广告、不含统计、不含任何第三方 SDK，不进行跨应用或跨网站追踪，也不使用 AdSupport 或 App Tracking Transparency 框架。应用隐私清单（<code>PrivacyInfo.xcprivacy</code>，已包含在应用中）声明 <code>NSPrivacyTracking = false</code>，且无任何数据采集类型。</p>
+
+  <h2>7. 第三方服务</h2>
+  <p>无。本应用仅使用 Apple 系统框架（PhotoKit 和 Vision），均在本机运行。</p>
+
+  <h2>8. 儿童隐私</h2>
+  <p>PeopleFree 不面向 13 岁以下儿童，我们也无意从任何人那里收集数据。由于我们不收集任何数据，本应用对所有年龄段都是安全的。</p>
+
+  <h2>9. 你的选择</h2>
+  <ul>
+    <li>在<em>iOS 设置 → PeopleFree</em>中授予或撤销照片访问权限。</li>
+    <li>30 天内在<em>照片 → 相簿 → 最近删除</em>恢复已删除照片。</li>
+    <li>可在应用“设置”中清除扫描缓存，或卸载应用以删除本应用的全部数据。</li>
+  </ul>
+
+  <h2>10. 政策变更</h2>
+  <p>如果我们改变应用处理数据的方式，会在本页面更新并标注新的生效日期。</p>
+
+  <h2>11. 联系方式</h2>
+  <p>对本政策或本应用有疑问？请发送邮件至
+  <a href="mailto:kevinfunfk@foxmail.com">kevinfunfk@foxmail.com</a>。</p>
+</body>
+</html>

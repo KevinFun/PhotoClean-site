@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PeopleFree — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; color: #1c1c1e; }
+  h1 { font-size: 1.7em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.2em; margin-top: 1.8em; }
+  .meta { color: #6b6b70; font-size: 0.9em; margin-bottom: 2em; }
+  .callout { background: #f0f4ff; border-left: 4px solid #4a6cf7; padding: 12px 16px; border-radius: 8px; margin: 1.2em 0; }
+  code { background: #eee; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  a { color: #1c5bf0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f2f2f7; }
+    .callout { background: #161a2e; border-left-color: #6b8bff; }
+    code { background: #1c1c1e; }
+    a { color: #6b9bff; }
+  }
+</style>
+</head>
+<body>
+  <h1>PeopleFree — Privacy Policy</h1>
+  <p class="meta">Effective date: June 28, 2026 &middot; <a href="privacy-policy-zh.html">中文版</a></p>
+
+  <div class="callout">
+    <strong>The short version:</strong> PeopleFree does not collect, transmit, or share any of your
+    personal data. Your photos never leave your device. All face detection and duplicate detection
+    happens on your device. There are no ads, no trackers, and no third-party analytics.
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>PeopleFree ("the App") is developed by Kai Feng. This policy explains how the App handles data
+  when you use it on your iPhone.</p>
+
+  <h2>2. Information we collect</h2>
+  <p>We do not collect any personal information. The App has no servers and no accounts. It does not
+  ask you to sign up, and it does not send anything to us or to any third party.</p>
+
+  <h2>3. Your photos &amp; on-device processing</h2>
+  <p>PeopleFree accesses your photo library through Apple's PhotoKit framework for exactly two
+  purposes:</p>
+  <ul>
+    <li><strong>Reading</strong> your photos to run <em>on-device</em> analysis — face detection
+    (Apple's Vision framework) to find photos that do <em>not</em> contain people, and perceptual
+    image hashing to find near-duplicates and bursts.</li>
+    <li><strong>Moving</strong> the photos you select into the system <em>Recently Deleted</em>
+    album, where they remain recoverable for 30 days.</li>
+  </ul>
+  <p>Your photos are <strong>never uploaded</strong>, never sent over the network, and never shared
+  with anyone. Face detection and perceptual hashing run entirely on your device. You can revoke
+  photo access at any time in <em>iOS Settings &rarr; PeopleFree</em>.</p>
+
+  <h2>4. Data stored on your device</h2>
+  <p>The App stores a few small files in its private Application Support container, and they never
+  leave your device:</p>
+  <ul>
+    <li>A cache of scan results (face-detection outcomes and perceptual hashes), so the App does not
+    need to re-analyze unchanged photos.</li>
+    <li>The list of photos you marked "Keep" (protected from deletion), identified by their local
+    photo identifiers.</li>
+  </ul>
+  <p>These files contain no personal data beyond what is needed to make the App work, and they are
+  deleted when you uninstall the App.</p>
+
+  <h2>5. Permissions the App requests</h2>
+  <ul>
+    <li><code>NSPhotoLibraryUsageDescription</code> — read the library to find people-free and
+    duplicate photos.</li>
+    <li><code>NSPhotoLibraryAddUsageDescription</code> — move the photos you choose to Recently
+    Deleted.</li>
+  </ul>
+  <p>No other permissions are requested.</p>
+
+  <h2>6. No tracking, no advertising, no analytics</h2>
+  <p>PeopleFree contains no advertising, no analytics, and no third-party SDKs. It does not track
+  you across apps or websites and does not use the AdSupport or App Tracking Transparency
+  frameworks. The App's privacy manifest (<code>PrivacyInfo.xcprivacy</code>, included in the App)
+  declares <code>NSPrivacyTracking = false</code> and no collected data types.</p>
+
+  <h2>7. Third-party services</h2>
+  <p>None. The App uses only Apple system frameworks (PhotoKit and Vision), which run on your device.</p>
+
+  <h2>8. Children's privacy</h2>
+  <p>PeopleFree is not directed to children under 13, and we do not knowingly collect any data from
+  anyone. Because we collect no data, the App is safe for all ages.</p>
+
+  <h2>9. Your choices</h2>
+  <ul>
+    <li>Grant or revoke photo access in <em>iOS Settings &rarr; PeopleFree</em>.</li>
+    <li>Recover any deleted photo from <em>Photos &rarr; Albums &rarr; Recently Deleted</em> within
+    30 days.</li>
+    <li>Clear cached scan results from the App's Settings, or remove all App data by uninstalling
+    the App.</li>
+  </ul>
+
+  <h2>10. Changes to this policy</h2>
+  <p>If we change how the App handles data, we will update this page with a new effective date.</p>
+
+  <h2>11. Contact</h2>
+  <p>Questions about this policy or the App? Email
+  <a href="mailto:kevinfunfk@foxmail.com">kevinfunfk@foxmail.com</a>.</p>
+</body>
+</html>
