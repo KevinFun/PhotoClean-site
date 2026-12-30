@@ -3,83 +3,113 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PeopleFree — 隐私政策</title>
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif;
-         max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; color: #1c1c1e; }
-  h1 { font-size: 1.7em; margin-bottom: 0.2em; }
-  h2 { font-size: 1.2em; margin-top: 1.8em; }
-  .meta { color: #6b6b70; font-size: 0.9em; margin-bottom: 2em; }
-  .callout { background: #f0f4ff; border-left: 4px solid #4a6cf7; padding: 12px 16px; border-radius: 8px; margin: 1.2em 0; }
-  code { background: #eee; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
-  a { color: #1c5bf0; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #000; color: #f2f2f7; }
-    .callout { background: #161a2e; border-left-color: #6b8bff; }
-    code { background: #1c1c1e; }
-    a { color: #6b9bff; }
-  }
-</style>
+<title>隐私政策 – 照片保质期（原“非人像管家”）</title>
+<meta name="description" content="“照片保质期”不向任何地方发送数据：没有账号，没有服务器，不做统计。它只在本机检查照片里有没有人，从不辨认是谁。">
+<link rel="canonical" href="https://kevinfun.xyz/PhotoClean-site/privacy-policy-zh.html">
+<link rel="alternate" hreflang="en" href="https://kevinfun.xyz/PhotoClean-site/privacy-policy.html">
+<link rel="alternate" hreflang="zh" href="https://kevinfun.xyz/PhotoClean-site/privacy-policy-zh.html">
+<meta name="theme-color" content="#ffdb1a">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <h1>PeopleFree（非人像管家）— 隐私政策</h1>
-  <p class="meta">生效日期：2026 年 6 月 28 日 &middot; <a href="privacy-policy.html">English</a></p>
+<body class="page">
 
-  <div class="callout">
-    <strong>一句话总结：</strong>PeopleFree 不收集、不传输、也不分享你的任何个人数据。你的照片绝不离开设备，人脸识别与重复照片识别全部在本机运行。没有广告、没有追踪、没有第三方统计。
+<header class="sticker">
+  <div class="wrap">
+    <div class="bar"><a class="home big" href="zh.html"><img src="images/icon.svg" alt="" width="30" height="30">照片保质期</a><a href="privacy-policy.html" hreflang="en" lang="en">English</a></div>
+    <h1>隐私政策</h1>
+    <p>适用于“照片保质期”，1.0 版时叫“非人像管家”（PeopleFree）。自 2026 年 12 月 30 日起生效。</p>
   </div>
+  <svg class="peel" viewBox="652 652 372 372" aria-hidden="true"><defs><linearGradient id="flap" gradientUnits="userSpaceOnUse" x1="726" y1="726" x2="838" y2="838"><stop stop-color="#fff"/><stop offset=".45" stop-color="#fff6c9"/><stop offset="1" stop-color="#edd685"/></linearGradient></defs><path class="under" d="M1024 652V1024H652Z"/><path class="flap" d="M1024 652C912.4 678 793.4 663.2 726.4 726.4C663.2 793.4 678 912.4 652 1024Z"/></svg>
+</header>
+
+<main><article>
+  <p class="short">你的照片只留在你的设备上。“照片保质期”没有服务器，没有账号，没有广告，不做统计，也没有任何第三方代码。为了不动有人的照片，它会在你的 iPhone 或 iPad 上检查照片里有没有人，记下“有”或“没有”。它从不辨认是谁，也不收集任何人脸数据。</p>
 
   <h2>1. 我们是谁</h2>
-  <p>PeopleFree（中文名「非人像管家」，以下简称“本应用”）由 Kai Feng 开发。本政策说明你在 iPhone 上使用本应用时，应用如何处理数据。</p>
+  <p>“照片保质期”（下称“App”）由 Kai Feng（下称“我们”）制作。1.0 版时它叫“非人像管家”，英文名 PeopleFree。本政策适用于两个名字下的 App、它的小组件和本网站。1.0 版做法不同的地方，文中会说明。</p>
 
   <h2>2. 我们收集的信息</h2>
-  <p>我们不收集任何个人信息。本应用没有服务器，也没有账号系统——不需要注册，也不会向我们或任何第三方发送任何内容。</p>
-
-  <h2>3. 你的照片与本机处理</h2>
-  <p>PeopleFree 通过 Apple 的 PhotoKit 框架访问你的图库，仅用于以下两个目的：</p>
+  <p>没有。App 不向我们或任何人发送数据，自身也不发起任何网络请求。不过有三件事值得说清楚：</p>
   <ul>
-    <li><strong>读取</strong>照片，进行<em>本机</em>分析——用 Apple Vision 框架做人脸识别，找出其中<em>没有人物</em>的照片；并用感知图像哈希找出相似重复照片与连拍。</li>
-    <li><strong>移动</strong>你选中的照片到系统的“最近删除”相簿，照片在那里 30 天内可恢复。</li>
-  </ul>
-  <p>你的照片<strong>绝不会被上传</strong>，绝不会被发送到网络，也绝不会分享给任何人。人脸识别与感知哈希完全在本机运行。你可以随时在<em>iOS 设置 → PeopleFree</em>中撤销照片访问权限。</p>
-
-  <h2>4. 存储在本设备上的数据</h2>
-  <p>本应用在其私有的 Application Support 容器中保存少量小文件，且它们绝不离开你的设备：</p>
-  <ul>
-    <li>扫描结果缓存（人脸识别结论与感知哈希），避免重复分析未变化的照片。</li>
-    <li>你标记为“保留”（受删除保护）的照片列表，以本地照片标识符记录。</li>
-  </ul>
-  <p>这些文件不含超出应用运行所需的任何个人数据，卸载应用即被删除。</p>
-
-  <h2>5. 本应用申请的权限</h2>
-  <ul>
-    <li><code>NSPhotoLibraryUsageDescription</code>——读取图库以找出无人像照片与重复照片。</li>
-    <li><code>NSPhotoLibraryAddUsageDescription</code>——把你选择的照片移至最近删除。</li>
-  </ul>
-  <p>本应用不申请任何其他权限。</p>
-
-  <h2>6. 不追踪、不广告、不统计</h2>
-  <p>PeopleFree 不含广告、不含统计、不含任何第三方 SDK，不进行跨应用或跨网站追踪，也不使用 AdSupport 或 App Tracking Transparency 框架。应用隐私清单（<code>PrivacyInfo.xcprivacy</code>，已包含在应用中）声明 <code>NSPrivacyTracking = false</code>，且无任何数据采集类型。</p>
-
-  <h2>7. 第三方服务</h2>
-  <p>无。本应用仅使用 Apple 系统框架（PhotoKit 和 Vision），均在本机运行。</p>
-
-  <h2>8. 儿童隐私</h2>
-  <p>PeopleFree 不面向 13 岁以下儿童，我们也无意从任何人那里收集数据。由于我们不收集任何数据，本应用对所有年龄段都是安全的。</p>
-
-  <h2>9. 你的选择</h2>
-  <ul>
-    <li>在<em>iOS 设置 → PeopleFree</em>中授予或撤销照片访问权限。</li>
-    <li>30 天内在<em>照片 → 相簿 → 最近删除</em>恢复已删除照片。</li>
-    <li>可在应用“设置”中清除扫描缓存，或卸载应用以删除本应用的全部数据。</li>
+    <li><strong>iCloud 照片。</strong>当你放大查看一张照片或一个视频，而它存放在 iCloud 里时，iOS 会从你自己的 iCloud 账户下载它。这发生在你和 Apple 之间。</li>
+    <li><strong>Apple 提供的数字。</strong>Apple 会告诉每一位开发者自己的 App 被下载了多少次。如果用户同意与 App 开发者共享数据（设置 &rarr; 隐私与安全性 &rarr; 分析与改进），开发者还能看到使用情况的总数和崩溃报告：设备型号、iOS 版本、程序停在代码的哪个位置。这些都不会说明你是谁，也不包含你的照片。</li>
+    <li><strong>电子邮件。</strong>你写信给我们，我们就有了你的邮箱地址和信的内容，只用来回复你。</li>
   </ul>
 
-  <h2>10. 政策变更</h2>
-  <p>如果我们改变应用处理数据的方式，会在本页面更新并标注新的生效日期。</p>
+  <h2>3. 人脸数据</h2>
+  <p>App 要保护有人的照片，就必须知道照片里有没有人。这一节说明具体是怎么做的。</p>
+  <ul>
+    <li><strong>App 做了什么。</strong>它使用 Apple 的 Vision 框架，这是 iOS 的一部分，在你的设备上运行。对每张照片，App 只问三件事：有几张人脸，有几个人的身形，以及“人”“孩子”“人群”这类笼统的词是否符合画面。由此得出一个“有”或“没有”：这张照片里有人，或者没有人。</li>
+    <li><strong>App 收集哪些人脸数据。</strong>没有。App 不做人脸识别，不生成面部特征信息或人脸模板，不读取面部的特征点或尺寸，也从不拿一张脸和另一张脸比对。它无法知道照片里是谁。</li>
+    <li><strong>保存什么。</strong>每张照片的“有”或“没有”，除此以外，不保存任何与照片中的人有关的内容。</li>
+    <li><strong>用来做什么。</strong>让有人的照片不会到期，并为你列出没有人的照片。没有其他用途，也没有这样的计划。</li>
+    <li><strong>与谁共享。</strong>不与任何人共享。不会发送给我们、Apple 或任何第三方。</li>
+    <li><strong>存放在哪里，保留多久。</strong>检查照片时，Vision 的结果只存在于内存中，用完立即丢弃。“有”或“没有”保存在你设备上 App 的私有文件夹里的一个文件中，这个文件不进入备份。照片离开图库后，它的记录会在 App 下一次读取图库时删除。删除 App 会删除整个文件。</li>
+    <li><strong>在 1.0 版中。</strong>“非人像管家”只检查人脸，并把同样的“有”或“没有”保存在私有文件夹里的 <code>scan-cache.json</code> 文件中。你可以在该版本的“设置”中清除它。升级到 2.0 后，这个文件会被删除。</li>
+  </ul>
+  <p>在 iOS 询问你是否允许访问照片之前，App 会先告诉你它要检查照片里有没有人，以及为什么。</p>
 
-  <h2>11. 联系方式</h2>
-  <p>对本政策或本应用有疑问？请发送邮件至
-  <a href="mailto:kevinfunfk@foxmail.com">kevinfunfk@foxmail.com</a>。</p>
+  <h2>4. 你的照片</h2>
+  <p>在你允许之后，App 会在你的设备上读取：</p>
+  <ul>
+    <li><strong>照片和视频的列表：</strong>日期、大小、视频长度，是不是截图、录屏或个人收藏，有没有编辑过，在哪些相簿里。它不读取照片的拍摄地点。</li>
+    <li><strong>每张照片的小图，</strong>用来判断里面有没有人（见第 3 节）、动物、纸张、美食或风景，上面有没有文字，以及照片是否模糊。App 只看有没有文字，不会去读写了什么。</li>
+    <li><strong>把一些照片放在一起比较，</strong>用来找出相似照片：拍摄时间相近的，以及可能是同一张的副本。为此，整张画面会被换算成一串数字，或者逐点对照；App 还会看里面有没有条形码或二维码，因为这类照片从不算作重复。比较完，这些全部丢弃，只留下结果：哪一张是多余的。</li>
+  </ul>
+  <p>截图、录屏和其他视频的内容不会被查看，App 只需要知道它们是什么类型。</p>
+  <p>App 只会对你的图库做一种改动：你点了清理，并在 iOS 询问时确认之后，照片会移到“最近删除”，在那里保留 30 天。开着 iCloud 照片时，它们也会从你的其他设备上消失，和你在“照片” App 里删除一样。App 不会编辑、添加或复制照片。</p>
+
+  <h2>5. 保存在你设备上的内容</h2>
+  <ul>
+    <li><strong>每张照片的一条记录：</strong>它在图库中的标识符、最近改动或编辑的时间、第 3 和第 4 节所说的那些“有”或“没有”、照片质量的分数、用来认出副本的一小段指纹，以及相似照片中哪一张更好。这个文件不进入备份。</li>
+    <li><strong>你的选择：</strong>打开了哪些标签、保质期多长、哪些相簿受保护、哪些照片由你保留或定了日期，以及什么时候提醒你。对你保留或定了日期的照片，App 还会记下 Apple 给这张照片在你所有设备上通用的标识符，这样换了新手机，你的决定依然有效。</li>
+    <li><strong>你的小票：</strong>日期，以及每种照片清理了几张、有多大。不含照片。</li>
+    <li><strong>供小组件、控制中心和快捷指令使用的内容：</strong>接下来每天有几张照片到期，以及过去一周到期而还没处理的有几张；每天最多六张照片的标识符，好让小组件显示小图；以及你通过控制中心或快捷指令盖了日期、App 还没来得及处理的照片。它们存放在设备的钥匙串里，只有 App 和它的小组件能读取，不会同步。</li>
+  </ul>
+  <p>你的选择和小票会进入设备的常规备份，和其他 App 的数据一样。这些内容都不会到我们手里。</p>
+  <p>主屏幕上的小组件会显示即将到期的照片的小图。如果你不希望这样，把小组件移除即可。锁屏上只显示数字。</p>
+
+  <h2>6. 权限</h2>
+  <ul>
+    <li><strong>照片，</strong>用来找出到期的照片，并删除你要清理的照片。你可以允许访问全部照片，也可以只允许一部分。</li>
+    <li><strong>通知，</strong>只有打开提醒时才需要。提醒在你的设备上生成，只在有照片到期的日子发出。</li>
+  </ul>
+  <p>App 不索取其他任何权限：不要相机、麦克风、通讯录，也不要定位。</p>
+
+  <h2>7. 不跟踪，无广告，不做统计</h2>
+  <p>App 不含广告和统计代码，不会跨 App 或网站跟踪你。App 内附的隐私清单也是这样声明的：不跟踪，不收集数据。</p>
+
+  <h2>8. 第三方</h2>
+  <p>App 不含第三方代码，也不使用第三方服务。</p>
+  <p>本网站由 GitHub Pages 托管。你打开网页时，GitHub 可能会记录 IP 地址等技术数据，详见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 的隐私声明</a>。网站不设置 Cookie，不统计访问量，也不从其他公司加载任何内容。</p>
+
+  <h2>9. 儿童</h2>
+  <p>App 适合所有年龄。它不收集任何人的信息，也包括儿童。</p>
+
+  <h2>10. 你的选择</h2>
+  <ul>
+    <li><strong>更改或收回照片访问权限：</strong>设置 &rarr; App &rarr; 照片保质期 &rarr; 照片。</li>
+    <li><strong>找回照片：</strong>30 天内，在“照片” App 的“最近删除”中恢复。</li>
+    <li><strong>关闭提醒：</strong>在 App 的“设置”中。</li>
+    <li><strong>删除 App 保存的内容：</strong>删除 App。我们手里什么都没有，所以没有什么需要请我们删除。删除 App 后，iOS 可能会保留第 5 节提到的少量钥匙串内容。它们不含照片，离开你的设备就毫无意义。</li>
+  </ul>
+
+  <h2>11. 变更</h2>
+  <p>如果 App 处理数据的方式有变化，本页会写明，并更新上方的日期。</p>
+  <ul>
+    <li><strong>2026 年 12 月 30 日：</strong>为 2.0 版和新名字重写。新增对身形、动物、纸张、美食、风景和模糊的判断，以及提醒、小组件、控制中心按钮和快捷指令。你的照片依然不会离开你的设备。</li>
+    <li><strong>2026 年 7 月 2 日：</strong>1.0 版的隐私政策。</li>
+  </ul>
+
+  <h2>12. 联系我们</h2>
+  <p>对本政策或 App 有疑问，请写信到 <a href="mailto:kevinfunfk@foxmail.com">kevinfunfk@foxmail.com</a>。</p>
+</article></main>
+
+<footer class="wrap">
+  <nav><a href="zh.html">照片保质期</a><a href="https://apps.apple.com/app/id6780888135">App Store</a><a href="mailto:kevinfunfk@foxmail.com">联系</a><a href="privacy-policy.html" hreflang="en" lang="en">English</a></nav>
+  “照片保质期”由 Kai Feng 制作，1.0 版时叫“非人像管家”。iPhone、iPad 和 App Store 是 Apple Inc. 的商标。
+</footer>
 </body>
 </html>

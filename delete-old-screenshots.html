@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to delete old screenshots on iPhone, by hand or with a shortcut</title>
+<meta name="description" content="Three ways to get rid of old screenshots on iPhone: by hand in Photos, with a tested shortcut that deletes everything older than 30 days, or a few a day in an app.">
+<link rel="canonical" href="https://kevinfun.xyz/PhotoClean-site/delete-old-screenshots.html">
+<link rel="alternate" hreflang="en" href="https://kevinfun.xyz/PhotoClean-site/delete-old-screenshots.html">
+<link rel="alternate" hreflang="zh" href="https://kevinfun.xyz/PhotoClean-site/delete-old-screenshots-zh.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Best Before">
+<meta property="og:title" content="How to delete old screenshots on iPhone, by hand or with a shortcut">
+<meta property="og:description" content="Three ways to get rid of old screenshots on iPhone: by hand in Photos, with a tested shortcut that deletes everything older than 30 days, or a few a day in an app.">
+<meta property="og:url" content="https://kevinfun.xyz/PhotoClean-site/delete-old-screenshots.html">
+<meta property="og:image" content="https://kevinfun.xyz/PhotoClean-site/images/share-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffdb1a">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to delete old screenshots on iPhone, by hand or with a shortcut", "description": "Three ways to get rid of old screenshots on iPhone: by hand in Photos, with a tested shortcut that deletes everything older than 30 days, or a few a day in an app.", "inLanguage": "en", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://kevinfun.xyz/PhotoClean-site/delete-old-screenshots.html", "image": "https://kevinfun.xyz/PhotoClean-site/images/share-en.jpg", "author": {"@type": "Person", "name": "Kai Feng"}, "about": {"@type": "MobileApplication", "name": "Best Before", "operatingSystem": "iOS 18.0", "applicationCategory": "UtilitiesApplication", "url": "https://apps.apple.com/app/id6780888135"}}</script>
+</head>
+<body class="page">
+
+<header class="sticker">
+  <div class="wrap">
+    <div class="bar"><a class="home big" href="index.html"><img src="images/icon.svg" alt="" width="30" height="30">Best Before</a><a href="delete-old-screenshots-zh.html" hreflang="zh" lang="zh">中文</a></div>
+    <h1>Delete old screenshots on iPhone</h1>
+    <p>Updated December 30, 2026, by the maker of Best Before</p>
+  </div>
+  <svg class="peel" viewBox="652 652 372 372" aria-hidden="true"><defs><linearGradient id="flap" gradientUnits="userSpaceOnUse" x1="726" y1="726" x2="838" y2="838"><stop stop-color="#fff"/><stop offset=".45" stop-color="#fff6c9"/><stop offset="1" stop-color="#edd685"/></linearGradient></defs><path class="under" d="M1024 652V1024H652Z"/><path class="flap" d="M1024 652C912.4 678 793.4 663.2 726.4 726.4C663.2 793.4 678 912.4 652 1024Z"/></svg>
+</header>
+
+<main><article>
+  <p class="short">Photos keeps every screenshot until you delete it. There is no setting that removes the old ones. You can delete them by hand under <strong>Collections, Media Types, Screenshots</strong>, build a shortcut that finds everything older than 30 days, or have an app show you the ones that are due.</p>
+
+  <div class="table"><table class="compare">
+    <thead><tr><th></th><th>By hand in Photos</th><th>With a shortcut</th><th>With Best Before</th></tr></thead>
+    <tbody>
+      <tr><th>Finds the old ones</th><td>You scroll</td><td>Yes, by date</td><td>Yes, by date</td></tr>
+      <tr><th>Lets you keep single ones</th><td>Yes</td><td>No, all or nothing. Favorites can be left out</td><td>Yes, with a tap</td></tr>
+      <tr><th>Comes back by itself</th><td>No</td><td>Only if you automate it</td><td>Yes, with a reminder if you want one</td></tr>
+      <tr><th>What you need</th><td>Nothing</td><td>Some patience, once</td><td>A free app</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>By hand, in Photos</h2>
+  <ol>
+    <li>Open Photos and go to <strong>Collections</strong>, <strong>Media Types</strong>, <strong>Screenshots</strong>.</li>
+    <li>Tap <strong>Select</strong>, then slide a finger across the pictures to select many at once.</li>
+    <li>Tap the trash can and confirm.</li>
+  </ol>
+  <p>Apple describes <a href="https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/ios">where screenshots go</a> and <a href="https://support.apple.com/en-us/104967">how to delete photos</a>.</p>
+
+  <h2>Everything older than 30 days, with a shortcut</h2>
+  <figure class="side"><div class="screen"><img src="images/shortcut-en.webp" width="720" height="1564" loading="lazy" alt="The finished shortcut: Subtract 30 days from Current Date. Find Photos where all are true: Is a Screenshot, Date Taken is before Adjusted Date, Is Not Favorite. Delete Photos."></div><figcaption>The finished shortcut in iOS 27. Every blue word is filled in, also the last one.</figcaption></figure>
+  <p>The Shortcuts app comes with the iPhone. We built and ran this shortcut with iOS 27.3. It finds screenshots taken more than 30 days ago, leaves out your favorites, and deletes the rest after you have confirmed.</p>
+  <ol>
+    <li>In Shortcuts, tap <strong>+</strong>. Search for <strong>Adjust Date</strong> and add it.</li>
+    <li>Make it say <strong>Subtract 30 days from Current Date</strong>: tap Add and choose Subtract, tap the number and type 30, tap seconds and choose days, tap Date and choose Current Date from the row above the keyboard.</li>
+    <li>Add <strong>Find Photos</strong>. If it turns into “Filter Adjusted Date”, tap Adjusted Date and choose Clear Variable, so that it searches the whole library.</li>
+    <li>Tap <strong>Add Filter</strong>, then tap Album and choose <strong>Is a Screenshot</strong>.</li>
+    <li>Add a second filter. Set it to <strong>Date Taken</strong>, <strong>is before</strong>, then touch and hold the date and choose <strong>Adjusted Date</strong>.</li>
+    <li>Add a third filter, <strong>Is Not Favorite</strong>. Now a heart in Photos is enough to save a screenshot from this shortcut.</li>
+    <li>Add <strong>Delete Photos</strong>, and look at the last word. If Photos is pale, tap it and choose Photos, so that it turns blue.</li>
+    <li>Tap the play button.</li>
+  </ol>
+  <div class="note"><p><strong>If nothing is deleted, look at that last word.</strong> When it is pale, the step is not connected to the photos that were found. The shortcut still asks “Allow to delete 72 photos?”, you tap Delete, and nothing happens. There is no error message either.</p></div>
+  <div class="note"><p><strong>If iOS says that deleting so many photos is not allowed,</strong> open Settings, Apps, Shortcuts, Advanced, and switch on Allow Deleting Large Amounts of Data.</p></div>
+  <p>When iOS asks for your confirmation, you can look through the photos, but you cannot take out a single one. If there is a ticket among them that you still need, cancel, give it a heart in Photos, and run the shortcut again.</p>
+  <p>Next to the setting for large amounts is another one, Allow Deleting Without Confirmation. We would leave it off.</p>
+
+  <h2>A few a day, with Best Before</h2>
+  <p>This problem is why we made <a href="index.html">Best Before</a>. In it, a screenshot is good for 30 days, or for any time you choose. Today shows the ones that have reached their date. You tap what you want to keep and clear the rest. The older ones wait under Past their date, month by month. The app never deletes anything by itself.</p>
+  <p><a class="get big" href="https://apps.apple.com/app/id6780888135">Get it on the App Store</a></p>
+
+  <h2>Where deleted screenshots go</h2>
+  <p>In all three cases to Recently Deleted, for 30 days. Until then they still take up space. To get it back sooner, open Photos, Collections, Utilities, Recently Deleted, and delete them there. With iCloud Photos on, they disappear from your other devices too.</p>
+
+  <h2>Fewer screenshots from the start</h2>
+  <p>If you only want to send a screenshot to someone, tap its thumbnail right after taking it, and when you are done choose <strong>Copy and Delete</strong>. You can paste the picture into a message, and it never lands in your library.</p>
+
+  <h2>Who wrote this</h2>
+  <p>We make Best Before, so we are not neutral. The first two ways work without it. The steps were checked with iOS 27.3 in December 2026. If something has changed since, <a href="mailto:kevinfunfk@foxmail.com">please tell us</a>.</p>
+</article></main>
+
+<footer class="wrap">
+  <nav><a href="index.html">Best Before</a><a href="https://apps.apple.com/app/id6780888135">App Store</a><a href="privacy-policy.html">Privacy policy</a><a href="mailto:kevinfunfk@foxmail.com">Contact</a><a href="delete-old-screenshots-zh.html" hreflang="zh" lang="zh">中文</a></nav>
+  Best Before is made by Kai Feng. Until version 1 it was called PeopleFree. iPhone, iPad and App Store are trademarks of Apple Inc.
+</footer>
+</body>
+</html>

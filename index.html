@@ -3,52 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PeopleFree — Support</title>
-<meta name="description" content="PeopleFree finds the photos in your library that don't contain people — and near-duplicates — so you can clear the clutter in one tap. 100% on-device.">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-         max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; color: #1c1c1e; }
-  h1 { font-size: 2em; margin-bottom: 0.1em; }
-  .tag { color: #6b6b70; font-size: 1.05em; margin-top: -0.2em; }
-  h2 { font-size: 1.15em; margin-top: 2em; }
-  a { color: #1c5bf0; }
-  .cta { display: inline-block; margin-top: 16px; padding: 12px 22px; background: #4a6cf7; color: #fff;
-         text-decoration: none; border-radius: 12px; font-weight: 600; }
-  ul { padding-left: 1.2em; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #000; color: #f2f2f7; }
-    a { color: #6b9bff; }
-    .cta { background: #3454d6; }
-  }
-</style>
+<title>Best Before: a shelf life for screenshots and photos you don’t need forever</title>
+<meta name="description" content="Free app for iPhone and iPad. Screenshots expire after 30 days, blurry shots after 7. On the day you keep what matters and clear the rest. Photos of people never expire. Nothing leaves your device.">
+<link rel="canonical" href="https://kevinfun.xyz/PhotoClean-site/">
+<link rel="alternate" hreflang="en" href="https://kevinfun.xyz/PhotoClean-site/">
+<link rel="alternate" hreflang="zh" href="https://kevinfun.xyz/PhotoClean-site/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://kevinfun.xyz/PhotoClean-site/">
+<meta name="apple-itunes-app" content="app-id=6780888135">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Best Before">
+<meta property="og:title" content="People never expire. Screenshots should.">
+<meta property="og:description" content="Best Before gives the photos you don’t need forever a date. Free, on your device, no account.">
+<meta property="og:url" content="https://kevinfun.xyz/PhotoClean-site/">
+<meta property="og:image" content="https://kevinfun.xyz/PhotoClean-site/images/share-en.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffdb1a">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Best Before", "alternateName": ["Best Before Screenshot Cleaner", "PeopleFree"], "description": "Free app for iPhone and iPad. Screenshots expire after 30 days, blurry shots after 7. On the day you keep what matters and clear the rest. Photos of people never expire. Nothing leaves your device.", "url": "https://kevinfun.xyz/PhotoClean-site/", "installUrl": "https://apps.apple.com/app/id6780888135", "sameAs": "https://apps.apple.com/app/id6780888135", "image": "https://kevinfun.xyz/PhotoClean-site/images/share-en.jpg", "operatingSystem": "iOS 18.0, iPadOS 18.0", "applicationCategory": "MultimediaApplication", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Kai Feng"}}</script>
+<script src="date.js" defer></script>
 </head>
 <body>
-  <h1>PeopleFree</h1>
-  <p class="tag">Find the photos with no people — and near-duplicates — and clear the clutter in one tap.</p>
 
-  <h2>About</h2>
-  <p>PeopleFree helps you reclaim space in your photo library using <strong>on-device</strong> analysis:</p>
-  <ul>
-    <li><strong>Face detection</strong> (Apple's Vision framework) separates photos <em>without</em> people
-    (landscapes, food, skies, receipts, screenshots — your cleanup candidates) from photos <em>with</em> people.</li>
-    <li><strong>Perceptual hashing</strong> finds near-duplicates and bursts, so you can keep the best shot and clean the rest.</li>
-    <li><strong>Statistics</strong> shows how much space you can free at a glance.</li>
+<header class="sticker">
+  <div class="wrap">
+    <div class="bar"><span data-today="year"></span><a href="#how-to">How to</a><a href="privacy-policy.html">Privacy</a><a href="zh.html" hreflang="zh" lang="zh">中文</a></div>
+    <div class="hero">
+      <div>
+        <h1><span class="name">BEST<br>BEFORE</span> <span class="claim">People never expire. Screenshots should.</span></h1>
+        <p>A free app for iPhone and iPad that puts a date on the photos you don’t need forever. Screenshots are good for 30 days, blurry shots for 7. On the day, you keep what matters and clear the rest.</p>
+        <a class="get big" href="https://apps.apple.com/app/id6780888135">Get it on the App Store</a>
+        <p class="fine">No in-app purchases, no ads, no account. iOS or iPadOS 18 and later.</p>
+      </div>
+      <div class="screen"><img src="images/today-en.webp" width="720" height="1564" alt="The Today page: 11 photos expire today, and below them the photos already past their date, by kind."></div>
+    </div>
+  </div>
+  <svg class="peel" viewBox="652 652 372 372" aria-hidden="true"><defs><linearGradient id="flap" gradientUnits="userSpaceOnUse" x1="726" y1="726" x2="838" y2="838"><stop stop-color="#fff"/><stop offset=".45" stop-color="#fff6c9"/><stop offset="1" stop-color="#edd685"/></linearGradient></defs><path class="under" d="M1024 652V1024H652Z"/><path class="flap" d="M1024 652C912.4 678 793.4 663.2 726.4 726.4C663.2 793.4 678 912.4 652 1024Z"/></svg>
+</header>
+
+<main>
+<section class="wrap day">
+  <div>
+    <h2>On the day, you decide what stays</h2>
+    <p>Today shows the photos that have reached their date, and only those. Tap one and it stays: its sticker peels off. The rest goes with one button, after iOS has asked you once more.</p>
+    <p>Then a receipt prints. It says what went, and how much space it took. If you change your mind, the photos are in Recently Deleted for 30 days.</p>
+    <p>What piled up before you had the app waits under Past their date, month by month. No hurry.</p>
+  </div>
+  <div class="pair">
+    <div class="screen"><img src="images/keep-en.webp" width="720" height="1564" loading="lazy" alt="Photos that expire today, each with a yellow date sticker. Two have been tapped and are kept."></div>
+    <div class="screen"><img src="images/receipt-en.webp" width="720" height="1564" loading="lazy" alt="A printed receipt: 8 screenshots, 1 receipt and 2 blurry shots cleared, 8.5 MB of space."></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>How long is each kind of photo good for?</h2>
+  <p style="margin-top:18px;max-width:42em">Yellow labels are on from the start. The grey ones wait until you switch them on. You can change every number, from one day to five years.</p>
+  <ul class="labels">
+    <li><div><h3>Screenshots</h3><p>Anything you captured from the screen.</p></div><p class="life"><b>30</b> days</p></li>
+    <li><div><h3>Screen recordings</h3><p>Videos of your screen.</p></div><p class="life"><b>30</b> days</p></li>
+    <li><div><h3>Blurry shots</h3><p>Out of focus, or taken inside a pocket.</p></div><p class="life"><b>7</b> days</p></li>
+    <li><div><h3>Spare shots</h3><p>Copies, bursts and near-identical shots of one moment. The best one always stays.</p></div><p class="life"><b>7</b> days</p></li>
+    <li class="off"><div><h3>Receipts and documents</h3><p>Receipts, tickets, letters, whiteboards. A passport can look the same, so look before you clear. <span class="unseen">Off at the start.</span></p></div><p class="life"><b>90</b> days</p></li>
+    <li class="off"><div><h3>Food</h3><p>Meals, drinks and snacks. <span class="unseen">Off at the start.</span></p></div><p class="life"><b>180</b> days</p></li>
+    <li class="off"><div><h3>Photos without people</h3><p>Everything without a person or an animal in it. <span class="unseen">Off at the start.</span></p></div><p class="life"><b>1</b> year</p></li>
+    <li class="off"><div><h3>Scenery</h3><p>Skies, mountains, beaches, forests. <span class="unseen">Off at the start.</span></p></div><p class="life"><b>2</b> years</p></li>
   </ul>
-  <p>Everything runs locally on your iPhone; your photos never leave your device. No accounts, no ads,
-  no tracking, no network requests.</p>
+  <p style="margin-top:24px;max-width:42em">Or date a single photo by hand: where you parked, a Wi-Fi password, the shelf you measured. <a href="temporary-photos.html">How to give a photo an expiry date</a></p>
+</section>
 
-  <h2>How deletion works</h2>
-  <p>Photos you choose to remove are moved to the system <em>Recently Deleted</em> album. They are
-  <strong>recoverable for 30 days</strong> from <em>Photos &rarr; Albums &rarr; Recently
-  Deleted</em> — nothing is permanently destroyed, and every deletion asks you to confirm first.</p>
+<section class="never">
+  <div class="wrap">
+    <h2>What never expires</h2>
+    <strong class="big">People. Favorites.</strong>
+    <p>The app checks every photo for faces and figures, and leaves the photos of people alone. Favorites too. Pets, edited photos and photos in your own albums are also safe, unless you switch that off.</p>
+    <p class="dim">Two things to know. A screenshot is a screenshot, even with a person in it. And if you took the same group photo ten times, you can let all but the best one expire. That switch is off until you turn it on.</p>
+  </div>
+</section>
 
-  <h2>Need help?</h2>
-  <p>If you have a question, found a bug, or want to request a feature, email
-  <a href="mailto:kevinfunfk@foxmail.com">kevinfunfk@foxmail.com</a>.</p>
+<section class="wrap bill">
+  <div class="torn"><div class="receipt">
+    <div class="big">BEST BEFORE</div>
+    <span data-today="year"></span>
+    <dl><dt>Price</dt><dd>0.00</dd><dt>In-app purchases</dt><dd>0</dd><dt>Ads</dt><dd>0</dd><dt>Accounts</dt><dd>0</dd><dt>Trackers</dt><dd>0</dd><dt>Photos uploaded</dt><dd>0</dd></dl>
+    <dl class="sum"><dt>TOTAL</dt><dd>0.00</dd></dl>
+    <img src="images/barcode.svg" alt="" width="200" height="50">
+    <p>Thank you. Please come again<br>when something expires.</p>
+  </div></div>
+  <div>
+    <h2>What it costs</h2>
+    <p>Nothing. There is nothing to buy in it either.</p>
+    <p>It doesn’t cost you your privacy. Photos are checked on your iPhone or iPad with Apple’s own Vision framework, and the app has no server to send them to. It notes whether there is a person in a photo, never who it is. It works in airplane mode.</p>
+    <p><a href="privacy-policy.html">The privacy policy</a> lists everything the app keeps, and where.</p>
+  </div>
+</section>
 
-  <h2>Privacy</h2>
-  <p>PeopleFree collects no data and uploads nothing. Read the full
-  <a href="privacy-policy.html">Privacy Policy</a> (<a href="privacy-policy-zh.html">中文</a>).</p>
+<section class="wrap" id="how-to">
+  <h2>How to</h2>
+  <ul class="guides">
+    <li><a href="photos-without-people.html"><h3>Find photos without people</h3><span class="dim">The Photos app has no filter for that, and neither has Shortcuts. What works instead.</span></a></li>
+    <li><a href="delete-old-screenshots.html"><h3>Delete old screenshots</h3><span class="dim">By hand, with a shortcut that really deletes, or a few a day.</span></a></li>
+    <li><a href="temporary-photos.html"><h3>Give a photo an expiry date</h3><span class="dim">Parking spots and passwords don’t have to stay for good.</span></a></li>
+  </ul>
+</section>
+
+<section class="wrap">
+  <h2>Questions</h2>
+  <div class="asked">
+    <div><h3>Does it delete photos by itself?</h3><p>No. It shows you what has reached its date. You look, you clear, and iOS asks you to confirm. After that the photos stay in Recently Deleted for 30 days.</p></div>
+    <div><h3>Can it show me every photo without people?</h3><p>Yes. Open Labels, tap Photos without people, then See all. The list goes back to your first photo, and nothing is removed unless you pick it.</p></div>
+    <div><h3>Does it recognize faces?</h3><p>No. It checks whether there is a face or a figure in a photo and saves a yes or a no. It cannot tell one person from another.</p></div>
+    <div><h3>What happens with iCloud Photos?</h3><p>Clearing a photo is the same as deleting it in the Photos app. With iCloud Photos on, it goes from your other devices too, and you can bring it back for 30 days.</p></div>
+    <div><h3>Does it send notifications?</h3><p>Only if you ask for them, and only on days when something expires. Every day or once a week, at the time you choose.</p></div>
+    <div><h3>Does it look at videos?</h3><p>Only screen recordings get a date. Other videos are left alone.</p></div>
+    <div><h3>Are there widgets?</h3><p>Yes, for the Home Screen and the Lock Screen. There is also a Control Center button that puts a date on the photo you just took, and Siri and Shortcuts can tell you how many photos expire today.</p></div>
+    <div><h3>Which languages does it speak?</h3><p>17: English, Chinese (Simplified and Traditional), Japanese, Korean, Spanish, Portuguese, French, German, Italian, Dutch, Polish, Russian, Turkish, Indonesian, Vietnamese and Thai.</p></div>
+    <div><h3>I had PeopleFree. Where is it?</h3><p>This is it. Version 2 has a new name and does more, and the photos you had protected stay protected. If the App Store still shows PeopleFree, the update hasn’t reached you yet.</p></div>
+    <div id="help"><h3>Where do I get help?</h3><p>Write to <a href="mailto:kevinfunfk@foxmail.com">kevinfunfk@foxmail.com</a>, with a question, a problem or an idea. It helps to say which iPhone or iPad you have, and which version of iOS.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <nav><a href="https://apps.apple.com/app/id6780888135">App Store</a><a href="privacy-policy.html">Privacy policy</a><a href="mailto:kevinfunfk@foxmail.com">Contact</a><a href="zh.html" hreflang="zh" lang="zh">中文</a></nav>
+  Best Before is made by Kai Feng. Until version 1 it was called PeopleFree. iPhone, iPad and App Store are trademarks of Apple Inc.
+</footer>
 </body>
 </html>

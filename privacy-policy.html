@@ -3,105 +3,113 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PeopleFree — Privacy Policy</title>
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-         max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; color: #1c1c1e; }
-  h1 { font-size: 1.7em; margin-bottom: 0.2em; }
-  h2 { font-size: 1.2em; margin-top: 1.8em; }
-  .meta { color: #6b6b70; font-size: 0.9em; margin-bottom: 2em; }
-  .callout { background: #f0f4ff; border-left: 4px solid #4a6cf7; padding: 12px 16px; border-radius: 8px; margin: 1.2em 0; }
-  code { background: #eee; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
-  a { color: #1c5bf0; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #000; color: #f2f2f7; }
-    .callout { background: #161a2e; border-left-color: #6b8bff; }
-    code { background: #1c1c1e; }
-    a { color: #6b9bff; }
-  }
-</style>
+<title>Privacy policy – Best Before (formerly PeopleFree)</title>
+<meta name="description" content="Best Before sends nothing anywhere: no account, no server, no analytics. It checks on your device whether there are people in a photo, never who they are.">
+<link rel="canonical" href="https://kevinfun.xyz/PhotoClean-site/privacy-policy.html">
+<link rel="alternate" hreflang="en" href="https://kevinfun.xyz/PhotoClean-site/privacy-policy.html">
+<link rel="alternate" hreflang="zh" href="https://kevinfun.xyz/PhotoClean-site/privacy-policy-zh.html">
+<meta name="theme-color" content="#ffdb1a">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <h1>PeopleFree — Privacy Policy</h1>
-  <p class="meta">Effective date: June 28, 2026 &middot; <a href="privacy-policy-zh.html">中文版</a></p>
+<body class="page">
 
-  <div class="callout">
-    <strong>The short version:</strong> PeopleFree does not collect, transmit, or share any of your
-    personal data. Your photos never leave your device. All face detection and duplicate detection
-    happens on your device. There are no ads, no trackers, and no third-party analytics.
+<header class="sticker">
+  <div class="wrap">
+    <div class="bar"><a class="home big" href="index.html"><img src="images/icon.svg" alt="" width="30" height="30">Best Before</a><a href="privacy-policy-zh.html" hreflang="zh" lang="zh">中文</a></div>
+    <h1>Privacy policy</h1>
+    <p>For Best Before, called PeopleFree until version 1. In effect from December 30, 2026.</p>
   </div>
+  <svg class="peel" viewBox="652 652 372 372" aria-hidden="true"><defs><linearGradient id="flap" gradientUnits="userSpaceOnUse" x1="726" y1="726" x2="838" y2="838"><stop stop-color="#fff"/><stop offset=".45" stop-color="#fff6c9"/><stop offset="1" stop-color="#edd685"/></linearGradient></defs><path class="under" d="M1024 652V1024H652Z"/><path class="flap" d="M1024 652C912.4 678 793.4 663.2 726.4 726.4C663.2 793.4 678 912.4 652 1024Z"/></svg>
+</header>
+
+<main><article>
+  <p class="short">Your photos stay on your device. Best Before has no server, no account, no ads, no analytics and no code from anyone else. To leave the photos of people alone, it checks on your iPhone or iPad whether there is a person in a photo, and saves a yes or a no. It never works out who it is, and it collects no face data.</p>
 
   <h2>1. Who we are</h2>
-  <p>PeopleFree ("the App") is developed by Kai Feng. This policy explains how the App handles data
-  when you use it on your iPhone.</p>
+  <p>Best Before (“the app”) is made by Kai Feng (“we”). Until version 1 it was called PeopleFree, in Chinese 非人像管家. This policy covers the app under both names, its widgets, and this website. Where version 1 works differently, the policy says so.</p>
 
   <h2>2. Information we collect</h2>
-  <p>We do not collect any personal information. The App has no servers and no accounts. It does not
-  ask you to sign up, and it does not send anything to us or to any third party.</p>
-
-  <h2>3. Your photos &amp; on-device processing</h2>
-  <p>PeopleFree accesses your photo library through Apple's PhotoKit framework for exactly two
-  purposes:</p>
+  <p>None. The app sends nothing to us or to anyone else, and makes no network requests of its own. Three things are worth knowing all the same:</p>
   <ul>
-    <li><strong>Reading</strong> your photos to run <em>on-device</em> analysis — face detection
-    (Apple's Vision framework) to find photos that do <em>not</em> contain people, and perceptual
-    image hashing to find near-duplicates and bursts.</li>
-    <li><strong>Moving</strong> the photos you select into the system <em>Recently Deleted</em>
-    album, where they remain recoverable for 30 days.</li>
-  </ul>
-  <p>Your photos are <strong>never uploaded</strong>, never sent over the network, and never shared
-  with anyone. Face detection and perceptual hashing run entirely on your device. You can revoke
-  photo access at any time in <em>iOS Settings &rarr; PeopleFree</em>.</p>
-
-  <h2>4. Data stored on your device</h2>
-  <p>The App stores a few small files in its private Application Support container, and they never
-  leave your device:</p>
-  <ul>
-    <li>A cache of scan results (face-detection outcomes and perceptual hashes), so the App does not
-    need to re-analyze unchanged photos.</li>
-    <li>The list of photos you marked "Keep" (protected from deletion), identified by their local
-    photo identifiers.</li>
-  </ul>
-  <p>These files contain no personal data beyond what is needed to make the App work, and they are
-  deleted when you uninstall the App.</p>
-
-  <h2>5. Permissions the App requests</h2>
-  <ul>
-    <li><code>NSPhotoLibraryUsageDescription</code> — read the library to find people-free and
-    duplicate photos.</li>
-    <li><code>NSPhotoLibraryAddUsageDescription</code> — move the photos you choose to Recently
-    Deleted.</li>
-  </ul>
-  <p>No other permissions are requested.</p>
-
-  <h2>6. No tracking, no advertising, no analytics</h2>
-  <p>PeopleFree contains no advertising, no analytics, and no third-party SDKs. It does not track
-  you across apps or websites and does not use the AdSupport or App Tracking Transparency
-  frameworks. The App's privacy manifest (<code>PrivacyInfo.xcprivacy</code>, included in the App)
-  declares <code>NSPrivacyTracking = false</code> and no collected data types.</p>
-
-  <h2>7. Third-party services</h2>
-  <p>None. The App uses only Apple system frameworks (PhotoKit and Vision), which run on your device.</p>
-
-  <h2>8. Children's privacy</h2>
-  <p>PeopleFree is not directed to children under 13, and we do not knowingly collect any data from
-  anyone. Because we collect no data, the App is safe for all ages.</p>
-
-  <h2>9. Your choices</h2>
-  <ul>
-    <li>Grant or revoke photo access in <em>iOS Settings &rarr; PeopleFree</em>.</li>
-    <li>Recover any deleted photo from <em>Photos &rarr; Albums &rarr; Recently Deleted</em> within
-    30 days.</li>
-    <li>Clear cached scan results from the App's Settings, or remove all App data by uninstalling
-    the App.</li>
+    <li><strong>iCloud Photos.</strong> If you open a photo or a video at full size and it is stored in iCloud, iOS downloads it from your own iCloud account. That happens between you and Apple.</li>
+    <li><strong>Numbers from Apple.</strong> Apple tells every developer how often an app is downloaded. From people who have agreed to share data with app developers (Settings &rarr; Privacy &amp; Security &rarr; Analytics &amp; Improvements), developers also see totals of how the app is used, and crash reports: the model, the version of iOS, and the place in the code where the app stopped. None of it says who you are, and none of it contains your photos.</li>
+    <li><strong>Email.</strong> If you write to us, we have your address and your message, and use them to answer you.</li>
   </ul>
 
-  <h2>10. Changes to this policy</h2>
-  <p>If we change how the App handles data, we will update this page with a new effective date.</p>
+  <h2>3. Face data</h2>
+  <p>The app protects photos of people, so it has to know whether there are people in a photo. This section explains exactly what happens.</p>
+  <ul>
+    <li><strong>What the app does.</strong> It uses Apple’s Vision framework, which is part of iOS and runs on your device. The app asks it three things about a photo: how many faces there are, how many human figures there are, and whether general words such as “people”, “child” or “crowd” fit the picture. From this it makes a single yes or no: there are people in this photo, or there are not.</li>
+    <li><strong>What face data the app collects.</strong> None. The app does not do face recognition. It creates no face prints and no face templates, reads no features or measurements of a face, and never compares one face with another. It cannot tell who is in a photo.</li>
+    <li><strong>What is saved.</strong> The yes or no for each photo, and nothing else about the people in it.</li>
+    <li><strong>What it is used for.</strong> To keep photos of people out of what may expire, and to show you your photos without people. It has no other use, and none is planned.</li>
+    <li><strong>Who it is shared with.</strong> Nobody. It is not sent to us, to Apple or to any third party.</li>
+    <li><strong>Where it is stored, and for how long.</strong> While a photo is being checked, what Vision finds is held in memory and discarded right after. The yes or no is kept in a file in the app’s private folder on your device, which is left out of backups. When a photo leaves your library, its entry is deleted the next time the app reads the library. Deleting the app deletes the whole file.</li>
+    <li><strong>In version 1.</strong> PeopleFree looks for faces only, and saves the same kind of yes or no in a file called <code>scan-cache.json</code> in its private folder. You can clear it in the Settings of that version. Updating to version 2 deletes the file.</li>
+  </ul>
+  <p>The app tells you that it checks for people, and why, before iOS asks you for access to your photos.</p>
 
-  <h2>11. Contact</h2>
-  <p>Questions about this policy or the App? Email
-  <a href="mailto:kevinfunfk@foxmail.com">kevinfunfk@foxmail.com</a>.</p>
+  <h2>4. Your photos</h2>
+  <p>With your permission the app reads, on your device:</p>
+  <ul>
+    <li><strong>The list of your photos and videos:</strong> date, size, length of a video, whether something is a screenshot, a screen recording or a favorite, whether it was edited, and which albums it is in. It does not read where a photo was taken.</li>
+    <li><strong>A small version of each photo,</strong> to see whether it shows people (Section 3), animals, paper, food or scenery, whether there is writing on it, and whether it is blurred. The app sees that there is writing; it does not read it.</li>
+    <li><strong>Some photos side by side,</strong> to find spare shots: those taken around the same time, and those that may be copies of each other. For this, whole pictures are turned into rows of numbers or held against each other point by point, and the app looks for bar codes and QR codes, because pictures of those are never spare. All of it is thrown away after the comparison. Only the result stays: which photo is the spare one.</li>
+  </ul>
+  <p>Screenshots, screen recordings and other videos are not looked at: for them the app only needs to know what they are.</p>
+  <p>The app changes one thing in your library: when you clear photos, and confirm it when iOS asks, they move to Recently Deleted and stay there for 30 days. With iCloud Photos on, they also disappear from your other devices, just as if you had deleted them in the Photos app. The app does not edit, add or copy photos.</p>
+
+  <h2>5. What is stored on your device</h2>
+  <ul>
+    <li><strong>A note for each photo:</strong> its identifier in your library, when it was last changed or edited, the yes-or-no answers from Sections 3 and 4, a score for how good the picture is, a short fingerprint to recognize copies, and which photo is the better one if it is a spare shot. This file is left out of backups.</li>
+    <li><strong>Your choices:</strong> which labels are on and for how long, which albums are protected, which photos you kept or dated, and when you want to be reminded. For each photo you kept or dated, the app also notes the identifier that Apple gives a photo on all of your devices, so that your decision still counts on a new phone.</li>
+    <li><strong>Your receipts:</strong> the date, and how many photos of each kind were cleared and how large they were. No pictures.</li>
+    <li><strong>For widgets, Control Center and Shortcuts:</strong> how many photos expire on each of the coming days, or did in the past week and are still there, the identifiers of up to six of them a day so that a widget can show small pictures, and the photos you have dated with Control Center or Shortcuts until the app has picked them up. This is kept in the device’s keychain, where only the app and its widgets can read it, and it is not synced.</li>
+  </ul>
+  <p>Your choices and receipts are part of the normal backup of your device, like the data of any other app. None of this ever reaches us.</p>
+  <p>A widget on the Home Screen can show small pictures of photos that are about to expire. If you would rather not have that, remove the widget. On the Lock Screen it shows numbers only.</p>
+
+  <h2>6. Permissions</h2>
+  <ul>
+    <li><strong>Photos,</strong> to find what has reached its date and to remove what you clear. You can give access to all photos or only to some.</li>
+    <li><strong>Notifications,</strong> only if you switch on reminders. They are created on your device and sent only on days when something expires.</li>
+  </ul>
+  <p>The app asks for nothing else: not for the camera, the microphone, your contacts or your location.</p>
+
+  <h2>7. No tracking, no ads, no analytics</h2>
+  <p>The app contains no advertising and no analytics, and does not track you across apps or websites. The privacy manifest inside the app says the same: no tracking, no collected data.</p>
+
+  <h2>8. Third parties</h2>
+  <p>The app contains no third-party code and uses no third-party service.</p>
+  <p>This website is hosted by GitHub Pages. When you open a page, GitHub may record technical data such as your IP address; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. The website sets no cookies, does not count visits, and loads nothing from other companies.</p>
+
+  <h2>9. Children</h2>
+  <p>The app is suitable for all ages. It collects nothing from anyone, children included.</p>
+
+  <h2>10. Your choices</h2>
+  <ul>
+    <li><strong>Change or withdraw access to your photos:</strong> Settings &rarr; Apps &rarr; Best Before &rarr; Photos.</li>
+    <li><strong>Get a photo back:</strong> Recently Deleted in the Photos app, within 30 days.</li>
+    <li><strong>Stop the reminders:</strong> in the Settings of the app.</li>
+    <li><strong>Delete what the app has saved:</strong> delete the app. We hold nothing, so there is nothing you would have to ask us to delete. iOS may keep the few keychain entries described in Section 5 after an app is deleted. They contain no pictures and mean nothing outside your device.</li>
+  </ul>
+
+  <h2>11. Changes</h2>
+  <p>If the app starts to handle data differently, this page will say so, with a new date at the top.</p>
+  <ul>
+    <li><strong>December 30, 2026:</strong> rewritten for version 2 and its new name. New are the checks for human figures, animals, paper, food, scenery and blur, and the reminders, widgets, Control Center button and Shortcuts. Your photos still never leave your device.</li>
+    <li><strong>July 2, 2026:</strong> the policy for version 1.</li>
+  </ul>
+
+  <h2>12. Contact</h2>
+  <p>Questions about this policy or the app? Write to <a href="mailto:kevinfunfk@foxmail.com">kevinfunfk@foxmail.com</a>.</p>
+</article></main>
+
+<footer class="wrap">
+  <nav><a href="index.html">Best Before</a><a href="https://apps.apple.com/app/id6780888135">App Store</a><a href="mailto:kevinfunfk@foxmail.com">Contact</a><a href="privacy-policy-zh.html" hreflang="zh" lang="zh">中文</a></nav>
+  Best Before is made by Kai Feng. Until version 1 it was called PeopleFree. iPhone, iPad and App Store are trademarks of Apple Inc.
+</footer>
 </body>
 </html>
